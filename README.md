@@ -14,7 +14,7 @@ The website cannot be visit, since login details is not giving
 
 The live is just going to show the Login Session 
 
-slm.everythingvaconcept.com
+https://slm.everythingvaconcept.com
 
 ---
 
