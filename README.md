@@ -169,6 +169,38 @@ The Facilitator Dashboard provides facilitators with tools to manage cohorts, re
 ### Personalized Feedback Session
 ![Personalized Feedback Session](Screenshots/facilitator-dashboard/Personlized%20Feedback%20Session.png)
 
+
+## Admin Dashboard Screenshots
+
+The Admin Dashboard provides administrators with tools to manage students, cohorts, facilitators, lessons, weekly learning activities, submissions, announcements and student progress.
+
+### Admin Activities Logs
+![Admin Activities Logs](Screenshots/admin-%20dashboard/Admin%20Activities%20Logs.png)
+
+### Admin Announcement Centre
+![Admin Announcement Centre](Screenshots/admin-%20dashboard/Admin%20Announcement%20Centre.png)
+
+### Admin Cohort Management
+![Admin Cohort](Screenshots/admin-%20dashboard/Admin%20Cohort.png)
+
+### Admin Facilitators Management
+![Admin Facilitators Management](Screenshots/admin-%20dashboard/Admin%20Facilitators%20Management.png)
+
+### Admin Graduation and Live Classes
+![Admin Graduation and Live Classes](Screenshots/admin-%20dashboard/Admin%20Graduation%20and%20Live%20Classes.png)
+
+### Admin Lessons
+![Admin Lessons](Screenshots/admin-%20dashboard/Admin%20Lessons.png)
+
+### Admin Student Progress
+![Admin Student Progress](Screenshots/admin-%20dashboard/Admin%20Student%20Progress.png)
+
+### Admin Submission
+![Admin Submission](Screenshots/admin-%20dashboard/Admin%20Submission.png)
+
+### Admin Weeks
+![Admin Weeks](Screenshots/admin-%20dashboard/Admin%20Weeks.png)
+
 ## Project Information
 
 **Project:** Everything VA Concept Student Portal
