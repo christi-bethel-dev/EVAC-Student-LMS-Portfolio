@@ -10,7 +10,7 @@ The platform is designed to support students throughout their learning journey w
 
 ## Live Website 
 
-The website cannot be visit, since not login details is giving
+The website cannot be visit, since login details is not giving
 
 The live is just going to show the Login Session 
 
