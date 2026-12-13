@@ -1,4 +1,4 @@
-# EVAC-Student-LMS-Portfolio
+EVAC-Student-LMS-Portfolio
 
 # Everything VA Concept – Student Portal
 
@@ -118,56 +118,56 @@ The administrative environment supports the management of:
 
 Screenshots of the actual Student Portal interface are presented below.
 
-# Student Portal – Screenshots
 
-This section showcases the key interfaces and features of the Everything VA Concept Student Portal, including the student experience and facilitator workspace.
+# Project Screenshots
+
+The following screenshots showcase the two main interfaces of the Everything VA Concept Student Portal: the Student Dashboard and the Facilitator Dashboard.
 
 ## 1. Student Dashboard
 
-The Student Dashboard provides learners with a personalised space to access their profiles, assignments, feedback and course progress.
+The Student Dashboard gives learners access to their profiles, assignments, feedback and course progress.
 
 ### Login
-![Student Login](Student%20Dashboard/Login.png)
+![Student Login](Screenshots/student-dashboard/Login%20.png)
 
 ### Student Profile
-![Student Profile](Student%20Dashboard/Student%20Profile.png)
+![Student Profile](Screenshots/student-dashboard/Student%20Profile.png)
 
 ### Student Feedback
-![Student Feedback](Student%20Dashboard/Student%20Feedback.png)
+![Student Feedback](Screenshots/student-dashboard/Student%20Feedback.png)
 
 ### Student Assignment Dashboard
-![Student Assignment Dashboard](Student%20Dashboard/Student%20Assignment%20Dashboard.png)
+![Student Assignment Dashboard](Screenshots/student-dashboard/Student%20Assigment%20Dashboard%20.png)
 
 ### Complete Course Student Dashboard
-![Complete Course Student Dashboard](Student%20Dashboard/Complete%20Course%20Student%20Dashboard.png)
+![Complete Course Student Dashboard](Screenshots/student-dashboard/Complete%20Course%20Student%20Dashboard.png)
 
 ---
 
 ## 2. Facilitator Dashboard
 
-The Facilitator Dashboard provides tools for managing cohorts, reviewing student submissions, grading assignments and delivering personalised feedback.
+The Facilitator Dashboard provides facilitators with tools to manage cohorts, review student submissions, assess assignments, grade performance and provide personalised feedback.
 
 ### Facilitator Dashboard
-![Facilitator Dashboard](Facilitator%20Dashboard/Facilitator%20Dashboard.png)
+![Facilitator Dashboard](Screenshots/facilitator-dashboard/Facilitator%20Dashboard.png)
 
 ### Cohort Dashboard – View 1
-![Cohort Dashboard 1](Facilitator%20Dashboard/Cohort%20Dashboard%201.png)
+![Cohort Dashboard 1](Screenshots/facilitator-dashboard/Cohort%20Dashboard%201.png)
 
 ### Cohort Dashboard – View 2
-![Cohort Dashboard 2](Facilitator%20Dashboard/Cohort%20Dashboard%202.png)
+![Cohort Dashboard 2](Screenshots/facilitator-dashboard/Cohort%20Dashboard%202.png)
 
 ### Student Submissions
-![Student Submissions](Facilitator%20Dashboard/Students%20Submission.png)
+![Students Submission](Screenshots/facilitator-dashboard/Students%20Submission%20.png)
 
 ### Student Assignment Review
-![Student Assignment Review](Facilitator%20Dashboard/Student%20Assignment%20Review.png)
+![Student Assignment Review](Screenshots/facilitator-dashboard/Student%20Assignment%20Review%20.png)
 
 ### Grading Rubric Session
-![Grading Rubric Session](Facilitator%20Dashboard/Grading%20Rubic%20Session.png)
+![Grading Rubic Session](Screenshots/facilitator-dashboard/Grading%20Rubic%20Session.png)
 
-### Personalised Feedback Session
-![Personalized Feedback Session](Facilitator%20Dashboard/Personalized%20Feedback%20Session.png)
----
+### Personalized Feedback Session
+![Personalized Feedback Session](Screenshots/facilitator-dashboard/Personlized%20Feedback%20Session.png)
 
 ## Project Information
 
